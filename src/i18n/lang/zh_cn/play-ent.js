@@ -265,6 +265,10 @@ const SpecialExtremumBSPCB = createObj(1911, 'extremum');
 const ColorPCB = createObj(1913, 'color');
 // 豹子
 const BoaziPCB = createObj(1914, 'special');
+// PCB 定位球
+const FixedPlaceFirstPCB = createObj(3133, 'straight');
+const FixedPlaceSecondPCB = createObj(3134, 'straight');
+const FixedPlaceThirdPCB = createObj(3135, 'straight');
 // ======================= PCB =======================
 
 // ======================= K3 =======================
@@ -412,6 +416,9 @@ const EntPlayMenu = {
   ...SpecialExtremumBSPCB,
   ...ColorPCB,
   ...BoaziPCB,
+  ...FixedPlaceFirstPCB,
+  ...FixedPlaceSecondPCB,
+  ...FixedPlaceThirdPCB,
   // ====================== K3 =======================
   ...K3SpecialSum,
   ...K3SpecialBSOE,

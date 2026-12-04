@@ -729,6 +729,10 @@ export const PlayMenu = {
   Color_PCB: 1913,
   Boazi_PCB: 1914,
   SpecialCom3_PCB: 1915,
+  FixedPlace_PCB: 3132, // 定位球（一級選單）
+  FixedPlaceFirst_PCB: 3133,   // 第一球
+  FixedPlaceSecond_PCB: 3134, // 第二球
+  FixedPlaceThird_PCB: 3135,  // 第三球
 
   // K3
   Sum_K3: 1917,

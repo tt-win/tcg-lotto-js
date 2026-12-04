@@ -300,6 +300,11 @@ const PCBPlayRuleConfig = {
   Color_PCB: [PlayMenu.Color_PCB],
   Boazi_PCB: [PlayMenu.Boazi_PCB],
   SpecialCom3_PCB: [PlayMenu.SpecialCom3_PCB],
+  FixedPlace_PCB: [
+    PlayMenu.FixedPlaceFirst_PCB,
+    PlayMenu.FixedPlaceSecond_PCB,
+    PlayMenu.FixedPlaceThird_PCB,
+  ],
 };
 
 const K3PlayRuleConfig = {

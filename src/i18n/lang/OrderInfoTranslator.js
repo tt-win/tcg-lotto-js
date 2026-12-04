@@ -891,6 +891,16 @@ function getOrderInfoTranslatorList(lang) {
       getText: (content) => content.split(',').reduce((result, val) =>
         (`${result}${result ? ' ' : ''}${val}`), ''),
     },
+
+    // 定位球（bettingContent 例："0,,,," → "0"）
+    FIXED_PLACE_PCB: {
+      items: [
+        PlayMenu.FixedPlaceFirst_PCB, // 3133 第一球
+        PlayMenu.FixedPlaceSecond_PCB, // 3134 第二球
+        PlayMenu.FixedPlaceThird_PCB, // 3135 第三球
+      ],
+      getText: (content, bettingContent) => (bettingContent || content).replace(/,/g, ''),
+    },
   };
 
   const K3Translator = {
