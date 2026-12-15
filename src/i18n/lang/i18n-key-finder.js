@@ -10,8 +10,8 @@ import ID from './ID';
 import KO from './KO';
 import TW from './tw';
 import PT from './pt';
-import PH from './ph';
 import HI from './hi';
+import TY from './ty';
 
 export const lang = {
   // for compatibility, both ZH_CN and CN are CN
@@ -26,8 +26,8 @@ export const lang = {
   KO,
   TW,
   PT,
-  PH,
   HI,
+  TY,
 };
 
 const defaultLang = 'ZH_CN';

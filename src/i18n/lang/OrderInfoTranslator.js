@@ -522,6 +522,9 @@ function getOrderInfoTranslatorList(lang) {
         PlayMenu['11_Not_in_Winning_Numbers_LHC'],
         PlayMenu['12_Not_in_Winning_Numbers_LHC'],
 
+        // 7码任中
+        PlayMenu.Single_Number_LHC,
+
         //  連碼
         PlayMenu.Two_In_Normal_LHC,
         PlayMenu.Three_In_Normal_LHC,
@@ -887,6 +890,16 @@ function getOrderInfoTranslatorList(lang) {
       ],
       getText: (content) => content.split(',').reduce((result, val) =>
         (`${result}${result ? ' ' : ''}${val}`), ''),
+    },
+
+    // 定位球（bettingContent 例："0,,,," → "0"）
+    FIXED_PLACE_PCB: {
+      items: [
+        PlayMenu.FixedPlaceFirst_PCB, // 3133 第一球
+        PlayMenu.FixedPlaceSecond_PCB, // 3134 第二球
+        PlayMenu.FixedPlaceThird_PCB, // 3135 第三球
+      ],
+      getText: (content, bettingContent) => (bettingContent || content).replace(/,/g, ''),
     },
   };
 
@@ -1973,6 +1986,25 @@ function getOrderInfoTranslatorList(lang) {
     },
   }
 
+  const RPSTranslator = {
+    RPS: {
+      items: [
+        PlayMenu.RPS,
+        PlayMenu.RPS_SEC,
+        PlayMenu.RPS_THR,
+      ],
+      getText: (content) => {
+        const ballI18n = {
+          1: 'prizeListPrizeType.RPS_RED',
+          2: 'prizeListPrizeType.RPS_BLUE',
+          3: 'prizeListPrizeType.RPS_TIE',
+        }[content];
+
+        return `${i18n(ballI18n)}`;
+      },
+    }
+  };
+
   // 訂單詳情 / 投注內容 欄位需特殊處理的項目及處理方法
   const OrderInfoTranslatorList = {
     BSOE: {
@@ -2438,7 +2470,8 @@ function getOrderInfoTranslatorList(lang) {
     ...SEAK3Translator,
     ...SeaTranslator,
     ...NNPTranslator,
-    ...SEAPK10Translator
+    ...SEAPK10Translator,
+    ...RPSTranslator,
   };
 
   return OrderInfoTranslatorList;

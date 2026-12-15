@@ -226,6 +226,13 @@ const LANG = {
       5: 'สีเขียว',
       6: 'สีเหลือง',
     },
+
+    // RPS
+    RPS: {
+      1: 'ฝ่ายแดง',
+      2: 'ฝ่ายน้ำเงิน',
+      3: 'เสมอ',
+    },
   },
   // VXD
   vxd: {
@@ -386,6 +393,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'เป่ายิ้งฉุบ',
   },
   prizeListPrizeType: {
     P_BANKER: 'Banker',
@@ -400,6 +411,10 @@ const LANG = {
     VXD_4W_1: 'เหรียญขาว',
     VXD_3W1R_1: 'เหรียญขาว 3+ เหรียญแดง 1',
     VXD_3R1W_1: 'เหรียญแดง 3+ เหรียญขาว 1',
+
+    Hoo_Hey_How_0: 'ปลา',
+    Hoo_Hey_How_1: 'กุ้ง',
+    Hoo_Hey_How_2: 'ปู',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: 'เจ้ามือ(ไม่มีค่าใช้จ่าย)',
@@ -665,7 +680,13 @@ const LANG = {
       '10_8': 'อันดับ 10 - หมายเลข 8',
       '10_9': 'อันดับ 10 - หมายเลข 9',
       '10_10': 'อันดับ 10 - หมายเลข 10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'ฝ่ายแดง',
+    RPS_BLUE: 'ฝ่ายน้ำเงิน',
+    RPS_TIE: 'เสมอ',
   },
 
   // TODO i18n
@@ -749,6 +770,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'ใช้โบนัสของคุณเดิมพันในเกมที่กำหนด คุณยังไม่เป็นไปตามข้อกำหนดการเดิมพันของโบนัสที่ขอรับ',
   },
   gameHistoryCancel: 'ยกเลิกคำสั่งซื้อหรือไม่',
   gameHistoryCancel_success: 'สำเร็จ',

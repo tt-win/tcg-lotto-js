@@ -165,6 +165,13 @@ const LANG = {
       5: '초록',
       6: '노랑',
     },
+
+    // RPS
+    RPS: {
+      1: '빨강',
+      2: '파랑',
+      3: '무승부',
+    },
   },
   // VXD
   vxd: {
@@ -288,6 +295,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: '가위바위보',
   },
 
   prizeListPrizeType: {
@@ -303,6 +314,10 @@ const LANG = {
     VXD_4W_1: '모두 흰색',
     VXD_3W1R_1: '흰색3+빨강1',
     VXD_3R1W_1: '빨강3+흰색1',
+
+    Hoo_Hey_How_0: '물고기',
+    Hoo_Hey_How_1: '새우',
+    Hoo_Hey_How_2: '게',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: '은행가(커미션 없음)',
@@ -494,6 +509,12 @@ const LANG = {
       '10_9': '10위 - 번호 9',
       '10_10': '10위 - 번호 10',
     },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: '빨강',
+    RPS_BLUE: '파랑',
+    RPS_TIE: '무승부',
   },
 
   errorCode: {
@@ -576,6 +597,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: '보너스를 지정된 게임에 사용하세요. 신청한 보너스의 베팅 조건을 아직 충족하지 못했습니다.',
   },
   drawFrequency: '추첨 빈도',
   chooseFile: '가져오려면',

@@ -238,6 +238,13 @@ const LANG = {
       5: 'Green',
       6: 'Yellow',
     },
+
+    // RPS
+    RPS: {
+      1: 'Red',
+      2: 'Blue',
+      3: 'Draw',
+    },
   },
 
   // VXD
@@ -352,7 +359,7 @@ const LANG = {
     bigSmall: 'B/S',
     oddEven: 'O/E'
   },
-  
+
   gameGroupCode: {
     SSC: 'SSC',
     '11X5': '11X5',
@@ -395,6 +402,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'Rock-Paper-Scissors',
   },
 
   prizeListPrizeType: {
@@ -723,7 +734,13 @@ const LANG = {
       '10_8': '10th - No.8',
       '10_9': '10th - No.9',
       '10_10': '10th - No.10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'Red',
+    RPS_BLUE: 'Blue',
+    RPS_TIE: 'Draw',
   },
 
   seriesControlMapping: {
@@ -814,6 +831,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@ Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'Wager your bonus on designated games. You have not yet met the wagering requirement for the claimed bonus.',
   },
   gameHistoryCancel: 'Are you sure you want to cancel this ticket？',
   gameHistoryCancel_success: 'cancelled',

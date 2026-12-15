@@ -265,6 +265,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: '將您的獎金投注於特定遊戲。您尚未達到所申領獎金的投注要求。',
   },
   // new
   bettingApproach: {
@@ -706,6 +707,9 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO'
   },
   gameCode: {
     T2KFFC: '2000分分彩',
@@ -1224,6 +1228,7 @@ const LANG = {
   pkModeConfirmMsg: '訂單含有單挑玩法，獎金上限額 %@ ，超出的獎金無效',
   pkModeWarning: '此訂單含有單挑模式，如中獎系統將自動扣除超出單挑獎金的金額',
   skipOneClickBetMsg: '本次後不再進行確認提示',
+  skipOneClickBetTodayMsg: '今日不再顯示',
   manualBetPlaceHolder: `每注之間可以用回車丶空格[]丶逗號[,]或者分號[;]、["|"]隔開請導入TXT文件丶複製或者輸入支持格式如下：`,
   manualBetPlaceHolder_2Digit: `每注之間可以用回車丶逗號[,]或者分號[;]、["|"]隔開請導入TXT文件丶複製或者輸入支持格式如下：`,
   manualBetPlaceHolder_h5: '每注之間可以用回車丶空格[]丶逗號[,]或者分號[;]、["|"]隔開，請導入TXT文件丶複製或者輸入支持格式如下：',
@@ -2452,6 +2457,13 @@ const LANG = {
     P_SEAK3_SINGLE_SAME_THREE: '3同號單選',
     P_SEAK3_DIFFERENT_TWO: '2不同',
     P_SEAK3_DIFFERENT_THREE: '3不同',
+
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: '紅',
+    RPS_BLUE: '藍',
+    RPS_TIE: '平局',
   },
   longDragon: '長龍投注',
   longDragonLott: '彩種類型',

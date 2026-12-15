@@ -53,6 +53,13 @@ const LANG = {
       5: '緑',
       6: '黄色',
     },
+
+    // RPS
+    RPS: {
+      1: '赤',
+      2: '青',
+      3: '引き分け',
+    },
   },
 
   prizeListPrizeType: {
@@ -68,6 +75,10 @@ const LANG = {
     P_SEAK3_SINGLE_SAME_THREE: '3同号単選',
     P_SEAK3_DIFFERENT_TWO: '2つの異なるもの',
     P_SEAK3_DIFFERENT_THREE: '3つの異なるもの',
+
+    Hoo_Hey_How_0: '魚',
+    Hoo_Hey_How_1: 'エビ',
+    Hoo_Hey_How_2: 'カニ',
 
     // BCB
     P_BCB_BANKER: 'Banker',
@@ -239,7 +250,14 @@ const LANG = {
       '10_9': '第十位-番号9',
       '10_10': '第十位-番号10',
 
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS: 'じゃんけん',
+    RPS_RED: '赤',
+    RPS_BLUE: '青',
+    RPS_TIE: '引き分け',
   },
 
   // TODO i18n
@@ -279,6 +297,7 @@ const LANG = {
     CAN_NOT_BETTING_NOT_IN_SALE_TIME: '現在、この宝くじは販売されていません。しばらくしてから再試行してください。',
     B2B_TX_FAILED: 'ベットに失敗しました。後でもう一度お試しください',
     LGS_BETTING_AMOUNT_LESS_THAN_MINIMUM_ERROR: 'このプレイの最低ベット額は次の金額未満であってはなりません：',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'ボーナスは指定されたゲームでご利用ください。申請したボーナスの賭け条件をまだ達成していません。',
   },
   gameHistoryCancel: 'ベットをキャンセルしますか？',
   gameHistoryCancel_success: 'ベットをキャンセルしました。',

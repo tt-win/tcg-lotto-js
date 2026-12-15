@@ -199,6 +199,13 @@ const LANG = {
       5: 'Hijau',
       6: 'Kuning',
     },
+
+    // RPS
+    RPS: {
+      1: 'Merah',
+      2: 'Biru',
+      3: 'Seri',
+    },
   },
   // VXD
   vxd: {
@@ -359,6 +366,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'Batu-Gunting-Kertas',
   },
   prizeListPrizeType: {
     P_BANKER: 'Banker',
@@ -373,6 +384,10 @@ const LANG = {
     VXD_4W_1: '4 Putih',
     VXD_3W1R_1: '3 Putih+1 Merah',
     VXD_3R1W_1: '3 Merah+1 Putih',
+
+    Hoo_Hey_How_0: 'Ikan',
+    Hoo_Hey_How_1: 'Udang',
+    Hoo_Hey_How_2: 'Kepiting',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: 'Bankir(Gratis)',
@@ -576,7 +591,13 @@ const LANG = {
       '10_8': 'Peringkat 10 - Nomor 8',
       '10_9': 'Peringkat 10 - Nomor 9',
       '10_10': 'Peringkat 10 - Nomor 10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'Merah',
+    RPS_BLUE: 'Biru',
+    RPS_TIE: 'Seri',
   },
 
   errorCode: {
@@ -659,6 +680,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'Gunakan bonus Anda pada permainan tertentu. Anda belum memenuhi persyaratan taruhan untuk bonus yang diklaim.',
   },
   drawFrequency: 'Frekuensi the draw',
   chooseFile: 'unggah data',

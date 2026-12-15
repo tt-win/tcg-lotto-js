@@ -398,6 +398,12 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS_RED: 'লাল',
+    RPS_BLUE: 'নীল',
+    RPS_TIE: 'ড্র',
   },
 
   prizeListPrizeType: {
@@ -411,9 +417,9 @@ const LANG = {
     P_EVEN: 'Even',
     VTX_BS_BIG: 'Big',
     VTX_BS_SMALL: 'Small',
-    Hoo_Hey_How_0: 'Fish',
-    Hoo_Hey_How_1: 'Prawn',
-    Hoo_Hey_How_2: 'Crab',
+    Hoo_Hey_How_0: 'মাছ',
+    Hoo_Hey_How_1: 'চিংড়ি',
+    Hoo_Hey_How_2: 'কাঁকড়া',
     P_Fan_1: '1 Fan',
     P_Fan_2: '2 Fan',
     P_Fan_3: '3 Fan',
@@ -682,6 +688,7 @@ const LANG = {
     LGS_BETTING_AMOUNT_LESS_THAN_MINIMUM_ERROR: 'इस खेल के लिए न्यूनतम शर्त राशि इससे कम नहीं हो सकती है:',
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'अपने बोनस को निर्दिष्ट खेलों पर लगाएं। आपने अभी तक दावा किए गए बोनस की वैगरिंग आवश्यकता पूरी नहीं की है।',
   },
   gameHistoryCancel: 'Are you sure you want to cancel this ticket？',
   gameHistoryCancel_success: 'रद्द कर दिया',

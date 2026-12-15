@@ -151,6 +151,9 @@ const LHCPlayRuleConfig = {
   Normal_LHC: [
     PlayMenu.Normal_LHC,
   ],
+  Single_Number_LHC_FIRST_LAYER: [
+    PlayMenu.Single_Number_LHC_FIRST_LAYER,
+  ],
   Two_Sides_Total_Sum_BSOE_LHC: [
     PlayMenu.Two_Sides_Total_Sum_BSOE_LHC,
   ],
@@ -297,6 +300,11 @@ const PCBPlayRuleConfig = {
   Color_PCB: [PlayMenu.Color_PCB],
   Boazi_PCB: [PlayMenu.Boazi_PCB],
   SpecialCom3_PCB: [PlayMenu.SpecialCom3_PCB],
+  FixedPlace_PCB: [
+    PlayMenu.FixedPlaceFirst_PCB,
+    PlayMenu.FixedPlaceSecond_PCB,
+    PlayMenu.FixedPlaceThird_PCB,
+  ],
 };
 
 const K3PlayRuleConfig = {

@@ -228,6 +228,13 @@ const LANG = {
       5: 'Xanh lá',
       6: 'Vàng',
     },
+
+    // RPS
+    RPS: {
+      1: 'Đỏ',
+      2: 'Xanh',
+      3: 'Hòa',
+    },
   },
   // VXD
   vxd: {
@@ -384,6 +391,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'Oản tù tì',
   },
   prizeListPrizeType: {
     VTX_BS_BIG: 'Tài',
@@ -396,6 +407,10 @@ const LANG = {
     VXD_4W_1: '4 Trắng',
     VXD_3W1R_1: '3 Trắng + 1 Đỏ',
     VXD_3R1W_1: '3 Đỏ + 1 Trắng',
+
+    Hoo_Hey_How_0: 'Cá',
+    Hoo_Hey_How_1: 'Tôm',
+    Hoo_Hey_How_2: 'Cua',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: 'Nhà Cái(Miễn phí)',
@@ -620,7 +635,13 @@ const LANG = {
       '10_8': 'Hạng 10 - Số 8',
       '10_9': 'Hạng 10 - Số 9',
       '10_10': 'Hạng 10 - Số 10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'Đỏ',
+    RPS_BLUE: 'Xanh',
+    RPS_TIE: 'Hòa',
   },
 
   // TODO i18n
@@ -692,7 +713,7 @@ const LANG = {
     INTERNAL_SERVER_ERROR: 'lỗi hệ thống',
     OBJECT_NOT_EXIST: 'lỗi hệ thống',
     ILLEGAL_PARAMS_VALUE: 'lỗi hệ thống',
-    BETTING_MULTIPLE_OVER_LIMITS_ERROR: 'đặt cược có hiệu lực của bạn vượt quá giới hạn trên cho phép',
+    BETTING_MULTIPLE_OVER_LIMITS_ERROR: 'Số lần đặt cược của bạn đã vượt quá giới hạn cho phép',
     GAME_CLOSED_ERROR: 'trang đặt cược đã đóng',
     STAKES_ABOVE_LIMIT: 'Chào bạn, Quy định đặt cược là không được bao toàn bộ số, nghĩa là cùng 1 kỳ cùng 1 kiểu chơi cược quá %@ tổng các số. Nên đơn cược này tạm thời không được chấp nhận. Xin vui lòng sửa lại nội dung đơn cược. Mọi bất tiện xin quý khách vui lòng bỏ qua.',
 
@@ -706,6 +727,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'Đặt cược tiền thưởng của bạn vào trò chơi cụ thể. Bạn chưa đáp ứng yêu cầu cược của khoản thưởng đã nhận.',
   },
   gameHistoryCancel: 'xác nhận bỏ đơn',
   gameHistoryCancel_success: 'bỏ đơn thành công',

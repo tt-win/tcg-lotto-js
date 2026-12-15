@@ -911,6 +911,23 @@ const PlayMenu = {
     3107: 'Big/Small', // SEA SEAPK10 大小
     3108: 'Odd/Even', // SEA SEAPK10 單雙
 
+    // mini game mines
+
+    3109: 'Mines',
+    3110: 'Mines',
+    3111: 'Mines',
+
+    // RPS
+
+    3120: 'Rock-Paper-Scissors',
+    3121: 'Guess Win or Lose',
+    3122: 'Red / Blue Wins',
+
+    // MINIKENO
+    
+    3126: 'Mini Keno',
+    3127: 'Mini Keno',
+    3128: 'Mini Keno',
   },
 };
 

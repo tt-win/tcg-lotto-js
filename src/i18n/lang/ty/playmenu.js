@@ -150,7 +150,7 @@ const PlayMenu = {
     3037: 'Lucky Pick 12', // SEA TL642 Any
 
     // TL645
-    
+
     2919: 'Lucky Pick 3', // SEA TL645 Lucky Pick 3
     2921: 'Lucky Pick 12', // SEA TL645 Lucky Pick 12
     2924: 'Straight', // SEA TL645 Straight
@@ -429,7 +429,7 @@ const PlayMenu = {
     2481: 'Manual Enter EXACT 2D-Special ',
     2482: 'Norm ANY 2D-1st',
     2483: 'Norm EXACT 2D-1st',
-    2484: 'Manual Enter  EXACT 2D-1st',
+    2484: 'Manual Enter EXACT 2D-1st',
 
     2057: 'EXACT 3D-1st', // 上正三位数
     2059: 'ANY 3D-1st', // 上反三位数
@@ -565,6 +565,11 @@ const PlayMenu = {
     2530: 'Last 2D of AnyResult', // 中南部 后二包胆
     2534: 'Last 3D of AnyResult', // 中南部 后三包胆
     2538: 'Last 4D of AnyResult', // 中南部 后四包胆
+
+    3054: 'First 2D of AnyResult', // 北部 - 前二包胆
+    3055: 'First 2D 1K of AnyResult', // 北部 - 前二包胆1K
+    3056: 'First 2D of AnyResult', // 中南部 - 前二包胆
+    3057: 'First 2D 1K of AnyResult', // 中南部 - 前二包胆1K
 
     2641: 'Last 2D 1K of AnyResult', // 北部 后二包胆 1K
     2642: 'Last 2D 1K of AnyResult', // 中南部 后二包胆 1K
@@ -715,7 +720,7 @@ const PlayMenu = {
 
     // 一級選單
 
-    2647: 'Pick', // 任選 - 一級選單 Any_KENO 
+    2647: 'Pick', // 任選 - 一級選單 Any_KENO
     2656: 'Combinations', // 趣味 - 一級選單 Fun_KENO
 
     // 二級選單
@@ -859,11 +864,11 @@ const PlayMenu = {
     3074: 'Position C ,Big/Small,Odd/Even', // SEA 5D 第三球
     3075: 'Position D ,Big/Small,Odd/Even', // SEA 5D 第四球
     3076: 'Position E ,Big/Small,Odd/Even', // SEA 5D 第五球
-    3079: 'Position A Number Selection', // SEA 5D 第一球
-    3080: 'Position B Number Selection', // SEA 5D 第二球
-    3081: 'Position C Number Selection', // SEA 5D 第三球
-    3082: 'Position D Number Selection', // SEA 5D 第四球
-    3083: 'Position E Number Selection', // SEA 5D 第五球
+    3079: 'Pagpili ng Numero para sa Posisyon A', // SEA 5D 第一球
+    3080: 'Pagpili ng Numero para sa Posisyon B', // SEA 5D 第二球
+    3081: 'Pagpili ng Numero para sa Posisyon C', // SEA 5D 第三球
+    3082: 'Pagpili ng Numero para sa Posisyon D', // SEA 5D 第四球
+    3083: 'Pagpili ng Numero para sa Posisyon E', // SEA 5D 第五球
 
     // SEAK3-Level:1
 
@@ -887,6 +892,42 @@ const PlayMenu = {
     3095: 'Continuous', // SEA SEAK3 全順
     3096: '3 different', // SEA SEAK3 3不同
     3097: '2 different', // SEA SEAK3 2不同
+
+    // SEAPK10-Level:1
+
+    3100: 'Ranggo', // SEA SEAPK10 第1-10名排名
+    3101: '1-10 Malaki/Maliit', // SEA SEAPK10 第1-10名大小
+    3102: '1-10 Bihira/Pares', // SEA SEAPK10 第1-10名單雙
+
+    // SEAPK10-Level:2
+
+    3103: 'Ranggo', // SEA SEAPK10 第1-10名排名
+    3104: '1-10 Malaki/Maliit', // SEA SEAPK10 第1-10名大小
+    3105: '1-10 Bihira/Pares', // SEA SEAPK10 第1-10名單雙
+
+    // SEAPK10-Level:3
+
+    3106: 'Ranggo', // SEA SEAPK10 排名
+    3107: 'Malaki/Maliit', // SEA SEAPK10 大小
+    3108: 'Bihira/Pares', // SEA SEAPK10 單雙
+
+    // mini game mines
+
+    3109: 'Mines',
+    3110: 'Mines',
+    3111: 'Mines',
+
+    // CRG
+
+    3123: 'CRG',
+    3124: 'CRG',
+    3125: 'CRG',
+
+    // MINIKENO
+    
+    3126: 'Mini Keno',
+    3127: 'Mini Keno',
+    3128: 'Mini Keno',
   },
 };
 

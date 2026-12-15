@@ -506,6 +506,12 @@ const PlayMenu = {
     2242: '不出膽',
     2243: '不出膽',
 
+    // PCB 定位球
+    3132: '定位球',
+    3133: '第一球',
+    3134: '第二球',
+    3135: '第三球',
+
     // 娛樂城 PK10 番攤
     2541: '番攤',
     2542: '番',
@@ -1591,6 +1597,24 @@ const PlayMenu = {
     3106: '排名', // SEA SEAPK10 排名
     3107: '大/小', // SEA SEAPK10 大小
     3108: '單/雙', // SEA SEAPK10 單雙
+
+    // mini game mines
+
+    3109: 'Mines',
+    3110: 'Mines',
+    3111: 'Mines',
+
+    // CRG
+    
+    3123: 'CRG',
+    3124: 'CRG',
+    3125: 'CRG',
+
+    // MINIKENO
+
+    3126: 'Mini Keno',
+    3127: 'Mini Keno',
+    3128: 'Mini Keno',
 
     null: ' ',
   },

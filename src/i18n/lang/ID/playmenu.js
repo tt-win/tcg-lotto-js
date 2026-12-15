@@ -836,6 +836,30 @@ const PlayMenu = {
     3106: 'Peringkat', // SEA SEAPK10 排名
     3107: 'Besar/Kecil', // SEA SEAPK10 大小
     3108: 'Ganjil/Genap', // SEA SEAPK10 單雙
+
+    // mini game mines
+
+    3109: 'Mines',
+    3110: 'Mines',
+    3111: 'Mines',
+
+    // CRG
+
+    3123: 'CRG',
+    3124: 'CRG',
+    3125: 'CRG',
+
+    // RPS
+
+    3120: 'Batu-Gunting-Kertas',
+    3121: 'Tebak menang atau kalah',
+    3122: 'Merah / Biru menang',
+
+    // MINIKENO
+    
+    3126: 'Mini Keno',
+    3127: 'Mini Keno',
+    3128: 'Mini Keno',
   },
 };
 

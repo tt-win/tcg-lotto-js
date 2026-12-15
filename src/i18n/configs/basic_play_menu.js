@@ -478,6 +478,7 @@ export const PlayMenu = {
   Special_Combine_Zodiac_LHC: 1728,
   Join_Zodiac: 2031,
   Join_Main_LHC: 2040,
+  Single_Number_LHC_FIRST_LAYER: 3129,
 
   Special_Combine_Chinese_Zodiac_LHC: 1730,
   SpecialA_Animal_LHC: 1713,
@@ -593,6 +594,8 @@ export const PlayMenu = {
   '10_Not_in_Winning_Numbers_LHC': 2158,
   '11_Not_in_Winning_Numbers_LHC': 2160,
   '12_Not_in_Winning_Numbers_LHC': 2162,
+  // 7码任中
+  Single_Number_LHC: 3131,
 
   // 11x5 任選膽拖
   Any2_Dantuo_11X5: 2572,
@@ -726,6 +729,10 @@ export const PlayMenu = {
   Color_PCB: 1913,
   Boazi_PCB: 1914,
   SpecialCom3_PCB: 1915,
+  FixedPlace_PCB: 3132, // 定位球（一級選單）
+  FixedPlaceFirst_PCB: 3133,   // 第一球
+  FixedPlaceSecond_PCB: 3134, // 第二球
+  FixedPlaceThird_PCB: 3135,  // 第三球
 
   // K3
   Sum_K3: 1917,
@@ -1757,4 +1764,16 @@ export const PlayMenu = {
   'SEA_PK10_RANK': 3106, // SEA SEAPK10 排名
   'SEA_PK10_BS': 3107, // SEA SEAPK10 大小
   'SEA_PK10_OE': 3108, // SEA SEAPK10 單雙
+
+  // RPS-Level:1
+
+  'RPS': 3120,
+
+  // RPS-Level:2
+
+  'RPS_SEC': 3121,
+  
+  // RPS-Level:3
+
+  'RPS_THR': 3122,
 };

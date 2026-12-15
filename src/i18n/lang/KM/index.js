@@ -228,6 +228,13 @@ const LANG = {
       5: 'បៃតង',
       6: 'លឿង',
     },
+
+    // RPS
+    RPS: {
+      1: 'ក្រហម',
+      2: 'ខៀវ',
+      3: 'ស្មើគ្នា',
+    },
   },
   // VXD
   vxd: {
@@ -388,6 +395,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'ថ្ម ហ្សសន ក្រ',
   },
   prizeListPrizeType: {
     P_BANKER: 'Banker',
@@ -402,6 +413,10 @@ const LANG = {
     VXD_4W_1: '4 ពណ៌ស',
     VXD_3W1R_1: '3 ពណ៌ស + 1 ក្រហម',
     VXD_3R1W_1: '3 ក្រហម + 1 ពណ៌ស',
+
+    Hoo_Hey_How_0: 'ត្រី',
+    Hoo_Hey_How_1: 'បង្គា',
+    Hoo_Hey_How_2: 'ក្រាប',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: 'ធនាគារិក(គ្មានគណៈកម្មការ)',
@@ -592,7 +607,13 @@ const LANG = {
       '10_8': 'ចំណាត់ថ្នាក់ 10 - លេខ 8',
       '10_9': 'ចំណាត់ថ្នាក់ 10 - លេខ 9',
       '10_10': 'ចំណាត់ថ្នាក់ 10 - លេខ 10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'ក្រហម',
+    RPS_BLUE: 'ខៀវ',
+    RPS_TIE: 'ស្មើគ្នា',
   },
 
   // TODO i18n
@@ -676,6 +697,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'ដាក់ប្រាក់រង្វាន់របស់អ្នកភ្នាល់លើហ្គេមជាក់លាក់។ អ្នកមិនទាន់បានបំពេញលក្ខខណ្ឌភ្នាល់សម្រាប់ប្រាក់រង្វាន់ទេ។',
   },
   gameHistoryCancel: 'ប្រវត្តិល្បែងត្រូវបានលុប',
   gameHistoryCancel_success: 'ប្រវត្តិល្បែងត្រូវបានលុបដោយ-ជោគជ័យ',

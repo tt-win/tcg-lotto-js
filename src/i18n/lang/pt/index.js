@@ -174,6 +174,13 @@ const LANG = {
       5: 'Verde',
       6: 'Amarelo',
     },
+
+    // RPS
+    RPS: {
+      1: 'Vermelho',
+      2: 'Azul',
+      3: 'Empate',
+    },
   },
 
   // VXD
@@ -335,6 +342,10 @@ const LANG = {
     WGG: 'WGG',
     '5D': '5D',
     SEAK3: 'SEAK3',
+    MINES: 'MINES',
+    CRG: 'CRG',
+    MINIKENO: 'MINIKENO',
+    RPS: 'Jokenpô',
   },
 
   gameCode: {
@@ -440,6 +451,7 @@ const LANG = {
     // TL swertejtf2
     SWERTEJTF2_BET_NUMBER_BETTING_AMOUNT_OVER_LIMITS_ERROR: 'SOLD OUT',
     BET_NUMBER_IS_SUSPENDED_ERROR: 'Hạn mức tối đa còn lại của các số %@. Vui lòng kiểm tra phiếu cược',
+    CUSTOMER_NOT_ALLOW_PLAY_LOTTERY: 'Aposte seu bônus em jogos específicos. Você ainda não cumpriu os requisitos de aposta para o bônus reivindicado.',
   },
   recentlyGames: 'Jogos de Aposta',
   gameHistoryCancel: 'Tem certeza de que deseja cancelar este tíquete？',
@@ -539,6 +551,10 @@ const LANG = {
     VXD_4W_1: 'Tudo branco',
     VXD_3W1R_1: '3 branco + 1 vermelho',
     VXD_3R1W_1: '3 vermelho + 1 branco',
+
+    Hoo_Hey_How_0: 'Peixe',
+    Hoo_Hey_How_1: 'Camarão',
+    Hoo_Hey_How_2: 'Caranguejo',
 
     // BCR
     BCR_BANKER_PLAYER_TIE_0: 'Banqueira(Sem comissão)',
@@ -729,7 +745,13 @@ const LANG = {
       '10_8': '10º Lugar - Número 8',
       '10_9': '10º Lugar - Número 9',
       '10_10': '10º Lugar - Número 10',
-    }
+    },
+    MINES: 'Mines',
+    CRG: 'CRG',
+    MINIKENO: 'Mini Keno',
+    RPS_RED: 'Vermelho',
+    RPS_BLUE: 'Azul',
+    RPS_TIE: 'Empate',
   },
 };
 
